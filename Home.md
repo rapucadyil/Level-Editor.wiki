@@ -10,4 +10,4 @@ An example map data would look something like this :
 ```Tile #: 0, {X:0 Y:896 Width:128 Height:128}, 
 Tile #: 1, {X:1536 Y:896 Width:128 Height:128}, 
 Tile #: 2, {X:1664 Y:896 Width:128 Height:128}, 
-Tile #: 3, {X:1792 Y:896 Width:128 Height:128}, `
+Tile #: 3, {X:1792 Y:896 Width:128 Height:128}, 
